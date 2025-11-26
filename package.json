@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "google-search-suggestions",
+=======
+  "name": "cash-withdrawal",
+>>>>>>> e8188737625b30d0c353487e45903f8c0bd169eb
   "private": true,
   "version": "1.0.0",
   "engines": {

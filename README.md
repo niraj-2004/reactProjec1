@@ -1,10 +1,18 @@
+<<<<<<< HEAD
 In this project, let's build a **Google Search Suggestions** app by applying the concepts we have learned till now.
+=======
+In this project, let's build a **Cash Withdrawal** app by applying the concepts we have learned till now.
+>>>>>>> e8188737625b30d0c353487e45903f8c0bd169eb
 
 ### Refer to the image below:
 
 <br/>
 <div style="text-align: center;">
+<<<<<<< HEAD
     <img src="https://assets.ccbp.in/frontend/content/react-js/google-search-suggestions-output.gif" alt="google search suggestions output" style="max-width:70%;box-shadow:0 2.8px 2.2px rgba(0, 0, 0, 0.12)">
+=======
+    <img src="https://assets.ccbp.in/frontend/content/react-js/cash-withdrawal-output-v2.gif" alt="cash withdrawal" style="max-width:90%;box-shadow:0 2.8px 2.2px rgba(0, 0, 0, 0.12)">
+>>>>>>> e8188737625b30d0c353487e45903f8c0bd169eb
 </div>
 <br/>
 
@@ -13,8 +21,13 @@ In this project, let's build a **Google Search Suggestions** app by applying the
 <details>
 <summary>Click to view</summary>
 
+<<<<<<< HEAD
 - [Extra Small (Size < 576px) and Small (Size >= 576px)](https://assets.ccbp.in/frontend/content/react-js/google-search-suggestions-sm-output.png)
 - [Medium (Size >= 768px), Large (Size >= 992px) and Extra Large (Size >= 1200px)](https://assets.ccbp.in/frontend/content/react-js/google-search-suggestions-lg-output.png)
+=======
+- [Extra Small (Size < 576px) and Small (Size >= 576px)](https://assets.ccbp.in/frontend/content/react-js/cash-withdrawal-sm-output-v2.png)
+- [Medium (Size >= 768px), Large (Size >= 992px) and Extra Large (Size >= 1200px)](https://assets.ccbp.in/frontend/content/react-js/cash-withdrawal-lg-output-v2.png)
+>>>>>>> e8188737625b30d0c353487e45903f8c0bd169eb
 
 </details>
 
@@ -35,6 +48,7 @@ In this project, let's build a **Google Search Suggestions** app by applying the
 
 The app must have the following functionalities
 
+<<<<<<< HEAD
 - Initially, all suggestions in the `suggestionsList` should be displayed
 - When a value is provided in the search input, then display the suggestions which includes the search input irrespective of case
 - When the arrow of a suggestion is clicked, then the value of the search input should be updated with the respective suggestion clicked
@@ -44,6 +58,16 @@ The app must have the following functionalities
   | :--------: | :-------: |
   |     id     |  Number   |
   | suggestion |  String   |
+=======
+- Initially, the balance should be **2000** rupees
+- When a denomination is clicked, then the respective value should be deducted from the balance available
+- The `CashWithdrawal` component receives the `denominationsList` as a prop. It consists of a list of denomination objects with the following properties in each denomination object
+
+  |  Key  | Data Type |
+  | :---: | :-------: |
+  |  id   |  Number   |
+  | value |  Number   |
+>>>>>>> e8188737625b30d0c353487e45903f8c0bd169eb
 
 </details>
 
@@ -52,7 +76,11 @@ The app must have the following functionalities
 
 <br/>
 <div style="text-align: center;">
+<<<<<<< HEAD
     <img src="https://assets.ccbp.in/frontend/content/react-js/google-search-suggestions-component-structure-breakdown.png" alt="google search suggestions component structure" style="max-width:100%;box-shadow:0 2.8px 2.2px rgba(0, 0, 0, 0.12)">
+=======
+    <img src="https://assets.ccbp.in/frontend/content/react-js/cash-withdrawal-component-structure-v2.png" alt="cash withdrawal component structure" style="max-width:100%;box-shadow:0 2.8px 2.2px rgba(0, 0, 0, 0.12)">
+>>>>>>> e8188737625b30d0c353487e45903f8c0bd169eb
 </div>
 <br/>
 
@@ -64,10 +92,17 @@ The app must have the following functionalities
 
 Use these files to complete the implementation:
 
+<<<<<<< HEAD
 - `src/components/GoogleSuggestions/index.js`
 - `src/components/GoogleSuggestions/index.css`
 - `src/components/SuggestionItem/index.js`
 - `src/components/SuggestionItem/index.css`
+=======
+- `src/components/CashWithdrawal/index.js`
+- `src/components/CashWithdrawal/index.css`
+- `src/components/DenominationItem/index.js`
+- `src/components/DenominationItem/index.css`
+>>>>>>> e8188737625b30d0c353487e45903f8c0bd169eb
 </details>
 
 ### Quick Tips
@@ -76,6 +111,7 @@ Use these files to complete the implementation:
 <summary>Click to view</summary>
 <br>
 
+<<<<<<< HEAD
 - You can use the `box-shadow` CSS property to apply the box-shadow effect to containers
 
   ```
@@ -84,6 +120,15 @@ Use these files to complete the implementation:
 
   <br/>
    <img src="https://assets.ccbp.in/frontend/content/react-js/box-shadow-img.png" alt="box shadow" style="width:200px" />
+=======
+- The string method `slice()` extracts a section of a string and returns it as a new string, without modifying the original string
+
+  ```js
+  const text = "The quick brown fox";
+  console.log(text.slice(0, 3)); // The
+  console.log(text.slice(2, 3)); // e
+  ```
+>>>>>>> e8188737625b30d0c353487e45903f8c0bd169eb
 
 - You can use the `cursor` CSS property to specify the mouse cursor to be displayed when pointing over an element
 
@@ -100,11 +145,16 @@ Use these files to complete the implementation:
     outline: none;
   ```
 
+<<<<<<< HEAD
 </details>
+=======
+  </details>
+>>>>>>> e8188737625b30d0c353487e45903f8c0bd169eb
 
 ### Resources
 
 <details>
+<<<<<<< HEAD
 <summary>Image URLs</summary>
 
 - [https://assets.ccbp.in/frontend/react-js/google-logo.png](https://assets.ccbp.in/frontend/react-js/google-logo.png) alt should be **google logo**
@@ -114,13 +164,25 @@ Use these files to complete the implementation:
 </details>
 
 <details>
+=======
+>>>>>>> e8188737625b30d0c353487e45903f8c0bd169eb
 <summary>Colors</summary>
 
 <br/>
 
+<<<<<<< HEAD
 <div style="background-color: #bfbfbf; width: 150px; padding: 10px; color: white">Hex: #bfbfbf</div>
 <div style="background-color: #64748b; width: 150px; padding: 10px; color: white">Hex: #64748b</div>
 <div style="background-color: #475569; width: 150px; padding: 10px; color: white">Hex: #475569</div>
+=======
+<div style="background-color: #150b3e ; width: 150px; padding: 10px; color: white">Hex: #150b3e</div>
+<div style="background-color: #c7d2fe ; width: 150px; padding: 10px; color: black">Hex: #c7d2fe</div>
+<div style="background-color: #7c3aed ; width: 150px; padding: 10px; color: white">Hex: #7c3aed</div>
+<div style="background-color: #d4d2db ; width: 150px; padding: 10px; color: black">Hex: #d4d2db</div>
+<div style="background-color: #585076 ; width: 150px; padding: 10px; color: white">Hex: #585076</div>
+<div style="background-color: #382f5a ; width: 150px; padding: 10px; color: white">Hex: #382f5a</div>
+<div style="background-color: #c4c4c4 ; width: 150px; padding: 10px; color: black">Hex: #c4c4c4</div>
+>>>>>>> e8188737625b30d0c353487e45903f8c0bd169eb
 
 </details>
 

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import GoogleSuggestions from './components/GoogleSuggestions'
 
 import './App.css'
@@ -12,5 +13,31 @@ const suggestionsList = [
 ]
 
 const App = () => <GoogleSuggestions suggestionsList={suggestionsList} />
+=======
+import CashWithdrawal from './components/CashWithdrawal'
+
+import './App.css'
+
+const denominationsList = [
+  {
+    id: 1,
+    value: 50,
+  },
+  {
+    id: 2,
+    value: 100,
+  },
+  {
+    id: 3,
+    value: 200,
+  },
+  {
+    id: 4,
+    value: 500,
+  },
+]
+
+const App = () => <CashWithdrawal denominationsList={denominationsList} />
+>>>>>>> e8188737625b30d0c353487e45903f8c0bd169eb
 
 export default App
